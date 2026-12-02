@@ -50,6 +50,7 @@ The same rules apply to comprehension questions the user asks in between, outsid
 - If the user says prior knowledge is missing, explain briefly with small numbers instead of asking.
 - Give hints only while they help. After two wrong guesses or signs of impatience ("too many tricks"), explain directly.
 - One sentence that hits the core does more than a long derivation.
+- Go from the ideal to the measured: first the true quantity and the relation it obeys, then what it means (example, figure), only then how it is computed from data. In statistics, the population quantity before its estimator; label illustrations with the true values.
 - Abstract explanations do not land; a worked example with a few small numbers does.
 - Plots help when the user asks for them, for example several cases stacked vertically on a common axis.
 - If the user is still lost after an explanation, offer to go step by step: back to the starting situation, one statement per message, asking after each whether it is clear.
